@@ -6,7 +6,7 @@
 - 适配：**N1 2026.12 Alpha8**；候选表保留 N1 2026.12 Alpha7 / N1 2026.12 Alpha6 / N1 2026.12 Alpha3 / N1 2026.12 Alpha1 / N1 2026.10 Alpha10 / N1 2026.09 Alpha8 兜底
 - daemon：N1 2026.12 Alpha8 为 4.1.0（构建 2026.12.25），text memfd `0x60d000`（6,344,704 B）
 
-> **装好即用？** 完整安装/激活/排障说明见 **[使用教程 USAGE.md](USAGE.md)**；模块下载见 [Releases](https://github.com/hu847266h/scene-unlock-toolkit/releases/latest)。
+> **装好即用？** 完整安装/激活/排障说明见 **[使用教程 USAGE.md](USAGE.md)**；模块下载见 [Releases](https://github.com/kzktor/scene-unlock-toolkit/releases/latest)。
 >
 > **换版本怎么办？** 见 **[适配指南 daemon-patch/ADAPT.md](daemon-patch/ADAPT.md)**：App 侧改 `CAND_*` 候选表，daemon 侧可从 APK 的 `res/VN`（raw/daemon）静态解包后用 `scene_adapt.py` 定位补丁点（旧版本运行态 dump 亦可）。
 >

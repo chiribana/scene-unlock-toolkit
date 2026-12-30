@@ -39,7 +39,7 @@
 
 ### 1. 下载模块
 
-从 [GitHub Releases](https://github.com/hu847266h/scene-unlock-toolkit/releases/latest) 下载 `SceneUnlockLSP-vX.Y.apk`。
+从 [GitHub Releases](https://github.com/kzktor/scene-unlock-toolkit/releases/latest) 下载 `SceneUnlockLSP-vX.Y.apk`。
 
 校验（可选）：
 
