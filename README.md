@@ -12,6 +12,10 @@
 >
 > 模块 hook 表按版本候选表依次尝试（新版本放首位，旧版本保留兜底）；daemon 补丁偏移与版本一一对应，由 `daemon-patch/scene_adapt.py` 自动定位后写进 `patch.conf`。
 
+## 上游
+
+本项目基于原上游 [hu847266h/scene-unlock-toolkit](https://github.com/hu847266h/scene-unlock-toolkit) 修改并已**硬分叉**，现由本仓库独立维护，不再跟随上游。
+
 ## 背景
 
 Scene 的会员激活不走纯客户端判定，而是四层链路：
